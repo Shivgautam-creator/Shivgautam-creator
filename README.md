@@ -14,8 +14,8 @@ I love building websites and learning new technologies.
 **Goal:** To get a good Developer Job and build amazing projects.
 
 ### 📫 Connect With Me
-- LinkedIn: Your LinkedIn Link Here
-- Email: Your Email Here
+- LinkedIn: https: www.linkedin.com/in/shiv-gautam-183329454
+- Email: gautamshiv9463@gmail.com
 
 ---
 ⭐ *Open to Work - Let's build something great together!*
