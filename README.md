@@ -6,12 +6,12 @@
 
 **Building ideas into real-world applications.**
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=45D483&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Cybersecurity+Enthusiast;Building+Practical+Projects)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=45D483&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Building+Practical+Projects)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-45D483?style=for-the-badge&logo=google-chrome&logoColor=101820)](https://abhishek11-hub.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhishek11-hub)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishekyadav2611/)
-[![Email](https://img.shields.io/badge/Email-45D483?style=for-the-badge&logo=gmail&logoColor=101820)](mailto:abhishekcoe2611@gmail.com)
+[[Portfolio](https://img.shields.io/badge/Portfolio-45D483?style=for-the-badge&logo=google-chrome&logoColor=101820)](https://shivgautam-creator.github.io/)
+[[GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shivgautam-creator)
+[[LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiv-gautam-183329454)
+[[Email](https://img.shields.io/badge/Email-45D483?style=for-the-badge&logo=gmail&logoColor=101820)](mailto:gautamshiv9463@gmail.com)
 
 📍 Mumbai, Maharashtra, India
 
