@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Shiv Prasad Gautam
 
-### Aspiring Full Stack Developer | B.E. Information Technology Student | AI/ML Enthusiast.
+### Aspiring Full Stack Developer | B.Sc. Information Technology Student | AI/ML Enthusiast.
 
 **Building ideas into real-world applications.**
 
@@ -23,7 +23,7 @@
 
 I'm an **Information Technology Engineering student** at Nirmal Degree College of Commerce, passionate about building practical software solutions and exploring emerging technologies.
 
-- 🎓 Pursuing **B.E. in Information Technology** Nirmal Degree College of Commerce.
+- 🎓 Pursuing **B.Sc. in Information Technology** Nirmal Degree College of Commerce.
 - 💻 Interested in **Full Stack and Web Development**.
 - 🤖 Exploring **Artificial Intelligence and Machine Learning**.
 - 🚀 Building projects that solve real-world problems.
@@ -124,7 +124,7 @@ A collection of technologies and tools I work with and continue to explore.
 
 | Qualification | Institution | Year |
 |---|---|---|
-| B.E. Information Technology |  Nirmal Degree College of Commerce, University of Mumbai | 2025–2028 |
+| B.Sc. Information Technology |  Nirmal Degree College of Commerce, University of Mumbai | 2025–2028 |
 | HSC – Science | B.N.B Inter College | 2022–2024 |
 | SSC | B.N.B Inter College | 2012–2022 |
 
@@ -166,10 +166,10 @@ I'm always interested in connecting with developers, learning new technologies, 
 
 <div align="center">
 
-[[Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-45D483?style=for-the-badge&logo=google-chrome&logoColor=101820)](https://shivgautam-creator.github.io/)
+[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-45D483?style=for-the-badge&logo=google-chrome&logoColor=101820)]()
 
-[[LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiv-gautam-183329454)
-[[GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shivgautam-creator)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiv-gautam-183329454/)
+[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shivgautam-creator)
 
 </div>
 
